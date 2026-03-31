@@ -5,7 +5,6 @@ import logo from "@/assets/logo.png";
 
 const navLinks = [
   { label: "Home",       action: "home" },
-  { label: "About Us",   action: "route:/about" },
   { label: "Collection", action: "section:collection" },
   { label: "Products",   action: "route:/products" },
   { label: "Blog",       action: "section:blog" },
@@ -63,17 +62,9 @@ const Navbar = () => {
         {/* Brand */}
         <button
           onClick={() => handleNav("home")}
-          className="flex-shrink-0 flex items-center gap-3"
+          className="flex-shrink-0 flex items-center"
         >
-          <img src={logo} alt="Atelier" className="h-9 w-auto" />
-          <div className="hidden sm:block text-left">
-            <p className="text-white font-display font-semibold text-base tracking-[0.2em] uppercase leading-none">
-              Atelier
-            </p>
-            <p className="text-[#C9B898] text-[10px] tracking-[0.15em] uppercase mt-0.5">
-              Where Craft Meets Engineering
-            </p>
-          </div>
+          <img src={logo} alt="Atelier India" className="h-16 md:h-20 w-auto" />
         </button>
 
         {/* Desktop nav */}

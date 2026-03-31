@@ -58,16 +58,6 @@ const AboutSection = () => {
               <span className="text-foreground">purpose</span>.
             </p>
 
-            {/* Mini stats */}
-            <div className="flex gap-8 mb-10 border-t border-b border-border py-5">
-              {[["700+", "Projects"], ["12+", "Years"], ["98%", "Satisfaction"]].map(([val, label]) => (
-                <div key={label}>
-                  <p className="font-display font-light text-foreground" style={{ fontSize: "1.6rem", letterSpacing: "0.04em" }}>{val}</p>
-                  <p className="text-muted-foreground text-xs tracking-[0.2em] uppercase font-body mt-0.5">{label}</p>
-                </div>
-              ))}
-            </div>
-
             <button
               onClick={() => { navigate("/about"); window.scrollTo(0, 0); }}
               className="self-start flex items-center gap-3 border border-foreground/30 text-foreground px-8 py-3 text-xs tracking-[0.25em] uppercase font-body hover:border-[#879E82] hover:text-[#879E82] transition-all duration-300 group"
